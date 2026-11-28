@@ -1,0 +1,45 @@
+{
+  "name": "csrf-banking-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || ^25.0.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "start": "node --import tsx server/index.ts",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test:backend": "tsx --test tests/backend.test.ts",
+    "test:e2e": "playwright test",
+    "test": "npm run build && npm run test:backend && npm run test:e2e",
+    "db:reset": "node --import tsx scripts/reset-demo.ts"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.2.0",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tsx": "^4.21.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.18.2",
+    "@types/node": "^24.12.4",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@types/supertest": "^6.0.3",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "supertest": "^7.2.2",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.59.3",
+    "vite": "^8.3.0"
+  }
+}

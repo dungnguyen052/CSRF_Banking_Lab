@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+dist/
+data/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+/references/
+/evidence/
